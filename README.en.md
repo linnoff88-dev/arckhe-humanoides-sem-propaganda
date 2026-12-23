@@ -1,6 +1,6 @@
 # 🤖 Humanoids without the Hype
 
-[![Humanoids without the Hype](guia/assets/banner-en.jpg)](https://inematds.github.io/humanoides-sem-propaganda/guia/en/)
+[![Humanoids without the Hype](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-humanoides-sem-propaganda/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -11,16 +11,16 @@ You want to know what humanoid robots can actually do today without getting take
 ## 📖 User guide
 
 Full guide (landing page and walkthrough)  
-**https://inematds.github.io/humanoides-sem-propaganda/guia/en/**
+**https://linnoff88-dev.github.io/arckhe-humanoides-sem-propaganda/guia/en/**
 
 ## To get started, paste this prompt into your AI assistant (Claude Code or Codex)
 
 ```
-Read the repository at https://github.com/inematds/humanoides-sem-propaganda (the README, CHECKLIST.md, and kit/robos.json). Explain the three categories (for sale, in pilot programs, and announced only) and the five questions in plain language. Do not install or change anything until I say yes. Once I say yes, download the kit into a folder of mine, run the tests, and show me that they passed. Then, whenever I paste a news story about a humanoid robot, answer the five questions in CHECKLIST.md, quoting the passage from the story that supports each answer. Run "python3 -m kit noticia --respostas ..." with your answers and tell me the verdict (the kit answers in Portuguese). If the story mentions a robot listed in kit/robos.json, compare the story with the source listed there and tell me whether anything has changed. Do not make up numbers. If the story doesn't say, the answer is "no".
+Read the repository at https://github.com/linnoff88-dev/arckhe-humanoides-sem-propaganda (the README, CHECKLIST.md, and kit/robos.json). Explain the three categories (for sale, in pilot programs, and announced only) and the five questions in plain language. Do not install or change anything until I say yes. Once I say yes, download the kit into a folder of mine, run the tests, and show me that they passed. Then, whenever I paste a news story about a humanoid robot, answer the five questions in CHECKLIST.md, quoting the passage from the story that supports each answer. Run "python3 -m kit noticia --respostas ..." with your answers and tell me the verdict (the kit answers in Portuguese). If the story mentions a robot listed in kit/robos.json, compare the story with the source listed there and tell me whether anything has changed. Do not make up numbers. If the story doesn't say, the answer is "no".
 ```
 
-- **Just want to understand it without installing anything?** Read the [guide](https://inematds.github.io/humanoides-sem-propaganda/guia/en/) and [CHECKLIST.md](CHECKLIST.md) (in Portuguese).
-- **Where can I download it?** The kit is this repository, with no installer required. https://github.com/inematds/humanoides-sem-propaganda
+- **Just want to understand it without installing anything?** Read the [guide](https://linnoff88-dev.github.io/arckhe-humanoides-sem-propaganda/guia/en/) and [CHECKLIST.md](CHECKLIST.md) (in Portuguese).
+- **Where can I download it?** The kit is this repository, with no installer required. https://github.com/linnoff88-dev/arckhe-humanoides-sem-propaganda
 
 ---
 
@@ -32,7 +32,7 @@ Python 3.8 or later. The kit uses only the standard library. Tested on Linux wit
 Run the commands below to try the kit (the kit answers in Portuguese).
 
 ```bash
-git clone https://github.com/inematds/humanoides-sem-propaganda
+git clone https://github.com/linnoff88-dev/arckhe-humanoides-sem-propaganda
 cd humanoides-sem-propaganda
 python3 -m unittest discover -s tests -t .      # Ran 18 tests ... OK
 python3 -m kit robos                            # os 12 robôs por situação
@@ -71,4 +71,4 @@ To build from scratch, see [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese).
 
 Every robot in `kit/robos.json` and every figure in the guide has a source link and a date. The research was conducted on December 22, 2026. Performance figures almost always come from the manufacturers themselves. The research did not cover Brazilian prices, taxes, or Anatel.
 
-Open and free content from [INEMA.CLUB](https://inema.club).
+Open and free content from [ARCKHÉ AI](https://arckhe).

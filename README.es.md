@@ -1,6 +1,6 @@
 # 🤖 Humanoides sin Propaganda
 
-[![Humanoides sin Propaganda](guia/assets/banner-es.jpg)](https://inematds.github.io/humanoides-sem-propaganda/guia/es/)
+[![Humanoides sin Propaganda](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-humanoides-sem-propaganda/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -11,16 +11,16 @@ Quieres saber qué pueden hacer ya los robots humanoides de verdad, sin dejarte 
 ## 📖 Guía de uso
 
 Guía completa con página de presentación e instrucciones paso a paso  
-**https://inematds.github.io/humanoides-sem-propaganda/guia/es/**
+**https://linnoff88-dev.github.io/arckhe-humanoides-sem-propaganda/guia/es/**
 
 ## Para empezar, pega este pedido en tu IA (Claude Code o Codex)
 
 ```
-Lee el repositorio https://github.com/inematds/humanoides-sem-propaganda (el README, el CHECKLIST.md y kit/robos.json). Explícame en lenguaje sencillo las 3 categorías (a la venta, en fase piloto y solo anunciado) y las 5 preguntas. No instales ni cambies nada hasta que te dé el visto bueno. Cuando te lo dé, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Después, cada vez que pegue una noticia sobre un robot humanoide, responde las 5 preguntas de CHECKLIST.md citando el fragmento de la noticia que justifica cada respuesta, ejecuta "python3 -m kit noticia --respostas ..." con tus respuestas y dime el veredicto. Si la noticia menciona un robot que aparece en kit/robos.json, compárala con la fuente que figura allí y dime si algo cambió. No inventes cifras. Si la noticia no lo dice, la respuesta es «no».
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-humanoides-sem-propaganda (el README, el CHECKLIST.md y kit/robos.json). Explícame en lenguaje sencillo las 3 categorías (a la venta, en fase piloto y solo anunciado) y las 5 preguntas. No instales ni cambies nada hasta que te dé el visto bueno. Cuando te lo dé, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Después, cada vez que pegue una noticia sobre un robot humanoide, responde las 5 preguntas de CHECKLIST.md citando el fragmento de la noticia que justifica cada respuesta, ejecuta "python3 -m kit noticia --respostas ..." con tus respuestas y dime el veredicto. Si la noticia menciona un robot que aparece en kit/robos.json, compárala con la fuente que figura allí y dime si algo cambió. No inventes cifras. Si la noticia no lo dice, la respuesta es «no».
 ```
 
-- **¿Solo quieres entender el tema, sin instalar nada?** Lee la [guía](https://inematds.github.io/humanoides-sem-propaganda/guia/es/) y el [CHECKLIST.md](CHECKLIST.md) (en portugués).
-- **¿Dónde lo descargas?** El kit está en esta carpeta y se usa sin instalador. Repositorio en https://github.com/inematds/humanoides-sem-propaganda
+- **¿Solo quieres entender el tema, sin instalar nada?** Lee la [guía](https://linnoff88-dev.github.io/arckhe-humanoides-sem-propaganda/guia/es/) y el [CHECKLIST.md](CHECKLIST.md) (en portugués).
+- **¿Dónde lo descargas?** El kit está en esta carpeta y se usa sin instalador. Repositorio en https://github.com/linnoff88-dev/arckhe-humanoides-sem-propaganda
 
 ---
 
@@ -31,7 +31,7 @@ Lee el repositorio https://github.com/inematds/humanoides-sem-propaganda (el REA
 Salida de los comandos (el kit responde en portugués).
 
 ```bash
-git clone https://github.com/inematds/humanoides-sem-propaganda
+git clone https://github.com/linnoff88-dev/arckhe-humanoides-sem-propaganda
 cd humanoides-sem-propaganda
 python3 -m unittest discover -s tests -t .      # Ran 18 tests ... OK
 python3 -m kit robos                            # os 12 robôs por situação
@@ -70,4 +70,4 @@ Para construirlo desde cero, consulta el [PLAYBOOK.md](PLAYBOOK.md) (en portugu�
 
 Cada robot en `kit/robos.json` y cada cifra de la guía tienen enlace y fecha. Investigación del 22/12/2026. Las cifras de rendimiento proceden casi siempre del propio fabricante. La investigación dejó fuera los precios en Brasil, los impuestos y Anatel.
 
-Contenido abierto y gratuito de [INEMA.CLUB](https://inema.club).
+Contenido abierto y gratuito de [ARCKHÉ AI](https://arckhe).
